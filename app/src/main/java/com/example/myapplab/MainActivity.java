@@ -32,16 +32,18 @@ public class MainActivity extends AppCompatActivity {
 
     private void inicializarListaMascotas() {
         mascotas = new ArrayList<>();
-        mascotas.add(new Mascota(R.drawable.allan, "Allan", 5));
-        mascotas.add(new Mascota(R.drawable.betto, "Betto", 3));
-        mascotas.add(new Mascota(R.drawable.cindy, "Cindy", 2));
-        mascotas.add(new Mascota(R.drawable.diego, "Diego", 4));
-        mascotas.add(new Mascota(R.drawable.einstein, "Einstein", 1));
-        mascotas.add(new Mascota(R.drawable.firulais, "Firulais", 5));
-        mascotas.add(new Mascota(R.drawable.gotti, "Gotti", 3));
-        mascotas.add(new Mascota(R.drawable.hinno, "Hinno", 2));
-        mascotas.add(new Mascota(R.drawable.ivan, "Ivan", 4));
-        mascotas.add(new Mascota(R.drawable.juan, "Juan", 1));
+        mascotas.add(new Mascota(R.drawable.abis, "Abis", 5));
+        mascotas.add(new Mascota(R.drawable.arturito, "Arturito", 3));
+        mascotas.add(new Mascota(R.drawable.bengalí, "Bengalí", 2));
+        mascotas.add(new Mascota(R.drawable.bomby, "Bomby", 4));
+        mascotas.add(new Mascota(R.drawable.curly, "Curly", 1));
+        mascotas.add(new Mascota(R.drawable.georgina, "Georgina", 5));
+        mascotas.add(new Mascota(R.drawable.maine, "Maine", 3));
+        mascotas.add(new Mascota(R.drawable.nor, "Nor", 2));
+        mascotas.add(new Mascota(R.drawable.ragdoll, "Ragdoll", 4));
+        mascotas.add(new Mascota(R.drawable.sphyn, "Sphyn", 3));
+        mascotas.add(new Mascota(R.drawable.azuli, "Azuli", 2));
+        mascotas.add(new Mascota(R.drawable.chanti, "Chanti", 4));
     }
 
     @Override

@@ -29,11 +29,11 @@ public class FavoritosActivity extends AppCompatActivity {
 
     private void inicializarMascotasFavoritas() {
         mascotasFavoritas = new ArrayList<>();
-        mascotasFavoritas.add(new Mascota(R.drawable.allan, "Allan", 3));
-        mascotasFavoritas.add(new Mascota(R.drawable.cindy, "Cindy", 5));
-        mascotasFavoritas.add(new Mascota(R.drawable.einstein, "Einstein", 4));
-        mascotasFavoritas.add(new Mascota(R.drawable.gotti, "Gotti", 4));
-        mascotasFavoritas.add(new Mascota(R.drawable.ivan, "Ivan", 1));
+        mascotasFavoritas.add(new Mascota(R.drawable.abis, "Abis", 3));
+        mascotasFavoritas.add(new Mascota(R.drawable.arturito, "Arturito", 5));
+        mascotasFavoritas.add(new Mascota(R.drawable.bengalí, "Bengalí", 4));
+        mascotasFavoritas.add(new Mascota(R.drawable.bomby, "Bomby", 4));
+        mascotasFavoritas.add(new Mascota(R.drawable.curly, "Curly", 1));
     }
 
     @Override
